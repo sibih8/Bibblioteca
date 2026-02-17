@@ -1,0 +1,34 @@
+# Git ignore per BiblioTech
+
+# File di configurazione locale
+.env
+.env.local
+
+# Cache e log
+*.log
+.DS_Store
+
+# Cartelle temporanee
+/tmp
+/temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (se aggiungiamo build tools)
+node_modules/
+package-lock.json
+
+# Composer (se aggiungiamo dipendenze)
+vendor/
+composer.lock
+
+# Backup
+*.bak
+*~
+
+# Database locale
+db_data/
